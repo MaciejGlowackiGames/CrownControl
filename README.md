@@ -1,6 +1,6 @@
 # CrownControl
-Unreal Engine 5.8 C++ system showcasing procedural animation and Control Rig systems on NPCs interacting with the world and each other.
-I've decided to create this project in my free time to showcase my animation programming and AI programming skills. This is work in progress, for already finished projects please refer directly.
+Unreal Engine 5.8 C++ system showcasing ***procedural animation*** and ***Control Rig*** systems on NPCs interacting with the world and each other.
+I've decided to create this project in my free time to showcase my ***animation programming*** and ***AI programming*** skills. This is work in progress, for already finished projects please refer directly.
 
 Started: 25.11.2026
 
